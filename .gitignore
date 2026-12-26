@@ -1,0 +1,12 @@
+.venv/
+.env
+store.db
+store.db-*
+__pycache__/
+.pytest_cache/
+static/uploads/*
+!static/uploads/seed-necklace-ivory.jpg
+!static/uploads/seed-necklace-navy.jpg
+
+responsive-checks/
+
